@@ -4,3 +4,8 @@ Getting Started
 * [Installing UIKit](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Installing-UIKit)
 * [Setup & Authentication](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Setup-&-Authentication)
 * [Using Themes](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-Themes)
+
+UIKit Components
+* Social features
+* Chat features
+* Video features
