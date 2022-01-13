@@ -26,16 +26,12 @@ Below is the hierarchy list of our components that you can customize.
 * [My community page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/My-community-page)
 * [Category list page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Category-list-page)
 * [Community list by category page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-list-by-category-page)
-* Community creation page
-* Community profile edit page
-* Community setting page
-* Community push notification setting page
-* Community push notification setting - comment and reply relate event page
-* Community push notification setting - post relate event page
-* Community profile page
-* Community feed
-* Media gallery
-* Community member page
+* [Community creation page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-creation-page)
+* [Community profile edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-profile-edit-page)
+* [Community profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-profile-page)
+    * [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-feed)
+    * [Media gallery](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Media-gallery)
+* [Community member page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-member-page)
 
 ### Post
 * Post creation page
@@ -51,8 +47,8 @@ Below is the hierarchy list of our components that you can customize.
 * Comment edit page
 
 ### User
-* User profile page
-    * User feed
+* [User profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-profile-page)
+    * [User feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-feed)
 * User profile edit page
 * User setting page
 
