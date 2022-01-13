@@ -22,6 +22,8 @@ After logging in Console:
 1. Select Security.
 1. In the Security page, you can find the API key in the Keys section.
 
+![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FHByfbC7jAPzokdKTvOz4%2Fapikey.png?alt=media&token=305f0efa-d526-421a-bc84-aba4b0a1ae8b)
+
 ```kotlin
 class SimpleApp : Application() {
 
