@@ -66,7 +66,7 @@ You can also mention users in a poll post.
 
 ## Livestream
 
-To create a live stream post and for a detailed discussion on the live stream features, refer to Livestream post documentation.
+To create a live stream post and for a detailed discussion on the live stream features, refer to [Livestream post](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Livestream-post) documentation.
 
 You can mention users in a livestream post.
 ![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FKjOAOFaRSoMGhVY6Isyy%2Flivestream.png?alt=media&token=354fbde4-6180-4bc7-bf4b-ba0d25061f19)
