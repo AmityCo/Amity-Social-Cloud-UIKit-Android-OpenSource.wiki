@@ -34,17 +34,15 @@ Below is the hierarchy list of our components that you can customize.
 * [Community member page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-member-page)
 
 ### Post
-* Post creation page
-    * Livestream post
-* Post detail page
-* Post edit page
-* Post target selection page
-* Post sharing
-* Post rendering
+* [Post creation page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-creation-page)
+    * [Livestream post](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Livestream-post)
+* [Post detail page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-detail-page)
+* [Post edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-edit-page)
+* [Post target selection page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-target-selection-page)
 
 ### Comment
-* Comment creation
-* Comment edit page
+* [Comment creation](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Comment-creation)
+* [Comment edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Comment-edit-page)
 
 ### User
 * [User profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-profile-page)
