@@ -6,6 +6,6 @@ Getting Started
 * [Using Themes](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-Themes)
 
 UIKit Components
-* Social features
+* [Social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-the-social-feature)
 * Chat features
 * Video features
