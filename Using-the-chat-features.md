@@ -1,0 +1,18 @@
+Our chat functionality within the UIKit will allow you to explore how to best integrate and design messaging features and visually see how they will look in your app.
+
+![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX60ogKlcKvZFR15-4g%2F-MX61l0fK7q_VPd-Z5tJ%2Fimage%20(17).png?alt=media&token=bbad9406-1109-42c2-a26b-585fd6b28f58)
+
+# Whole feature using default settings
+
+You can use the whole chat features with the default settings. This is the quickest way to start using the Chat features. All the default logic and navigation has already been defined.
+
+![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX742YFdVzd6k7GXoC6%2Fimage%20(32)%20(1).png?alt=media&token=71830b91-1eda-4413-a74b-e1d405115de9)
+
+# Component customization
+
+There are many components that you can use and integrate into your existing application. UIKit provides already built UI elements in one page. You can change the appearances, such as color and typography in the [global settings](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-Themes). However, UIKit does not allow you to replace these small components with other views. In addition, you cannot modify the view hierarchy inside the page.
+
+* [Chat home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Chat-home-page)
+    * [Recent chat](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Recent-chat)
+* [Chat room page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Chatroom-page)
+
