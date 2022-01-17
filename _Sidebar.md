@@ -7,5 +7,4 @@ Getting Started
 
 UIKit Components
 * [Social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-the-social-feature)
-* Chat features
-* Video features
+* [Chat features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-the-chat-features)
