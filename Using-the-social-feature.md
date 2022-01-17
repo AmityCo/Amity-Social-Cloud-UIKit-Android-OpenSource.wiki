@@ -47,10 +47,10 @@ Below is the hierarchy list of our components that you can customize.
 ### User
 * [User profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-profile-page)
     * [User feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-feed)
-* User profile edit page
-* User setting page
+* [User profile edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-profile-edit-page)
+* [User setting page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-setting-page)
 
 ### Follow/Unfollow
-* Following/Follower user list page
-* Follow request page
-* Member selection page
+* [Following/Follower user list page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Following-and-Follower-user-list-page)
+* [Follow request page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Follow-request-page)
+* [Member selection page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Member-selection-page)
