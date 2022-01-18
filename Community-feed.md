@@ -4,5 +4,5 @@ This component shows a list of posts from a community feed.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Community feed | User can scroll vertically to see a list of posts from a community feed |
+| Community feed | Scroll vertically to see a list of posts from a community feed |
 
