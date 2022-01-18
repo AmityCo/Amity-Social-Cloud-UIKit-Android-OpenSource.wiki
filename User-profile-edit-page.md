@@ -6,5 +6,5 @@ This page allows a user to edit user's own profile information.
 
 | Feature | Description |
 | ------------- | ------------- |
-| User profile update | User can update the information such as avatar, display name, and description.  Profile will be updated upon tapping **Save**. |
+| User profile update | Update the profile information such as avatar, display name, and description.  Profile will be updated upon tapping **Save**. |
 
