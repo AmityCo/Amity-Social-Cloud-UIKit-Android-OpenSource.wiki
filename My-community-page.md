@@ -10,6 +10,6 @@ My community search view
 
 | Feature | Description |
 | ------------- | ------------- |
-| My community list | User can scroll vertically to see a list of communities that the user has joined sorted in alphabetical order. |
-| Community search  | User can search for a community using the Community name |
-| Community creation  | User can click on + button, to open Community Creation page  |
+| My community list | A list of communities that the user has joined, sorted in alphabetical order. Scroll vertically to see the complete list. |
+| Community search  | Search for a community using the Community name |
+| Community creation  | Click + to open Community Creation page and create a new community  |
