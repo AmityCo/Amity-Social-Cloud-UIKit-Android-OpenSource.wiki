@@ -7,4 +7,4 @@ This component shows a list of recommended communities. This is a list of commun
 | Feature | Description |
 | ------------- | ------------- |
 | Recommended Community list | Scroll horizontally to see up to four recommended communities |
-| Navigation to Community profile | Selecting a community item navigates to Community profile page |
+| Navigation to Community profile | Selecting a community in the list navigates to the community's profile page |
