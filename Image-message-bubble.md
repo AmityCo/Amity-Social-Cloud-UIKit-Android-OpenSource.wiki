@@ -6,7 +6,7 @@ An image message bubble is a message bubble with an image content. It appears wh
 
 | Feature | Description |
 | ------------- | ------------- |
-| Image thumbnails  | The system shows the image base on the image ratio. Once it is clicked, it will redirect the user to the edit message page. |
+| Image thumbnails  | The system shows the image based on the image ratio. Once it is tapped, it will redirect to the edit message page. |
 | Image upload state | The system will show the image uploading indicator while the image is being uploaded. |
 
 # Image preview page
@@ -17,6 +17,6 @@ An image message bubble is a message bubble with an image content. It appears wh
 
 | Feature | Description |
 | ------------- | ------------- |
-| Pinch zoom gesture | The user can pinch the screen to zoom in or out the image. |
-| back | Redirect user back to the previous page. |
+| Pinch zoom gesture | Pinch the screen to zoom in and zoom out the image |
+| back | Redirects to the previous page when tapped |
 
