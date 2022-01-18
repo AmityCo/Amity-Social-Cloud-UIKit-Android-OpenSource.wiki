@@ -10,5 +10,5 @@ This page shows a list of the most recent chats.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Recent chat list  | User can see a list of the most recent chats |
-| Navigation to Message list | When a user clicks a chat, UIKit opens a chatroom page |
+| Recent chat list  | A list of the most recent chats |
+| Navigation to Message list | Selecting a specific chat by tapping on it opens a chatroom page |
