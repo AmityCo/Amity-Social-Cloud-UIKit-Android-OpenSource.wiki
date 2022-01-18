@@ -6,4 +6,4 @@ This page provides a form for community profile update.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Community profile update | User can update the information such as avatar, community name, description, categories, etc for this community. Profile will be updated upon tapping SAVE. |
+| Community profile update | Update the community information such as avatar, community name, description, categories, etc. The community profile will be updated upon tapping **SAVE**. |
