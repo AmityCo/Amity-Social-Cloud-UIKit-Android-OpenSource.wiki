@@ -1,5 +1,7 @@
 This page shows user profile information as well as user feed.
 
+There are two views for the user profile page.
+
 ## 1. User's own profile
 
 This view allows the user to see his own user profile detail and his own user feed. There are two  states user can see.
@@ -17,14 +19,14 @@ This view allows the user to see his own user profile detail and his own user fe
 
 | Feature | Description |
 | ------------- | ------------- |
-| Follower counter | Shows the total count of followers. It will redirect to Following / Follower user list page when clicked. |
-| Following counter | Shows the total count of users that you're following. It will redirect to Following / Follower user list page when clicked. |
-| Pending follow request section | If you have pending follow requests from other users, you will see the pending request section. It will redirect to Follow request page when clicked. |
-| Edit user profile | It will redirect to User profile edit page when clicked. |
-| 3 dot button | It will redirect to User setting page (2.2) when clicked. |
+| Follower counter | Shows the total count of followers. It will redirect to Following / Follower user list page when tapped. |
+| Following counter | Shows the total count of users that you're following. It will redirect to Following / Follower user list page when tapped. |
+| Pending follow request section | If you have pending follow requests from other users, you will see the pending request section. It will redirect to Follow request page when tapped. |
+| Edit user profile | It will redirect to User profile edit page when tapped. |
+| 3 dot button | It will redirect to User setting page (2.2) when tapped. |
 
 ## Components
-* User feed 
+* [User feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-feed) 
 
 ## 2. Other user's profile
 
@@ -50,7 +52,7 @@ User feed is not shown since the current user is not connected and private setti
 
 **If the current user has send request to the viewing user and Private setting is Private**
 
-Cancel request is shown if user has pending request and waiting for the request to be accept
+Cancel request is shown if user has pending request and waiting for the request to be accepted.
 
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyGv-g4WgnkxqSPeDO%2F-McyJpG0dIXX0w9mHcxK%2Fimage.png?alt=media&token=595c18b9-d44a-4104-9b10-fbd594689265)
 
@@ -61,13 +63,12 @@ Cancel request is shown if user has pending request and waiting for the request 
 
 | Feature | Description |
 | ------------- | ------------- |
-| Follow button | When clicked, the system will make a connection with the User.
-If the Connection method = with request, system will change to cancel pending state. |
-| Cancel request button | When clicked, follow request will be canceled |
-| Follower counter | Showing the total count of followers. It will redirect to Following / Follower user list page when clicked. |
-| Following counter | Shows the total count of users that you're following. It will redirect to to Following / Follower user list page when clicked. |
-| Pending follow request section | If you have pending follow requests from other users, you will see the pending request section. It will redirect to Follow request page when clicked. |
-| Edit user profile | It will redirect to User profile page when clicked. |
+| Follow button | When tapped, the system will make a connection with the User. <br> If the Connection method = with request, system will change to cancel pending state. |
+| Cancel request button | When tapped, follow request will be canceled |
+| Follower counter | Shows the total count of followers. It will redirect to Following / Follower user list page when tapped. |
+| Following counter | Shows the total count of users that you're following. It will redirect to to Following / Follower user list page when tapped. |
+| Pending follow request section | If you have pending follow requests from other users, you will see the pending request section. It will redirect to Follow request page when tapped. |
+| Edit user profile | It will redirect to User profile page when tapped. |
 | User feed (Private view) | If a connection was not established, the user profile and the Private setting is Private. |
-| 3 dot button | It will redirect to User setting page (2.2) when clicked. |
+| 3 dot button | It will redirect to User setting page (2.2) when tapped. |
 
