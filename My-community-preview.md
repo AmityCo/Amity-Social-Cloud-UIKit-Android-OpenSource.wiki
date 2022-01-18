@@ -6,6 +6,6 @@ This component shows a preview of the communities that the user has joined.
 
 | Feature | Description |
 | ------------- | ------------- |
-| My Community list | User can scroll horizontally to see a list of up to eight communities that the user has joined sorted in alphabetical order. |
-| Navigation to Community profile page | When a user selects a community item, the user is navigated to Community Profile page  |
-| Navigation to My community page | When a user selects the arrow, the user is navigated to My community page |
+| My Community list | A list of up to eight communities that the user has joined, sorted in alphabetical order. Scroll horizontally to see the complete list.|
+| Navigation to Community profile page | Selecting a community navigates to the selected Community's profile page  |
+| Navigation to My community page | Tapping the arrow navigates to My community page |
