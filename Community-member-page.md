@@ -6,5 +6,5 @@ This page displays the list of members for a given community. It has separate ta
 
 | Feature | Description |
 | ------------- | ------------- |
-| Navigation to user profile page | Selecting a member from the list navigates to the user's profile page |
+| Navigation to user profile page | Selecting a member from the list navigates to the member's profile page |
 | Report user | User can report members present in community |
