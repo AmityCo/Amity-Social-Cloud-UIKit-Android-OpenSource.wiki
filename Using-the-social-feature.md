@@ -1,3 +1,5 @@
+Our community group functionality within the UIKit will allow you to explore social features and how they will look in your app. <br>
+
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXBN0wcZZoi0encfjO1%2F-MXBNE1Xpt1jHd9ef6uf%2Fimage%20(56).png?alt=media&token=9be117de-7dd3-44dd-9b54-b22715317022)
 
 # Whole feature using default settings
