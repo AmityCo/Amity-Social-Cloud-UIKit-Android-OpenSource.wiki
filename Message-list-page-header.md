@@ -8,5 +8,5 @@ This is header portion fn the message list.
 | Feature | Description |
 | ------------- | ------------- |
 | User avatar | If the user has no avatar, the system will show the default avatar |
-| User Display name | If  the user has no display name, the default display name will be 'anonymous'. |
-| Back button | Redirects user back to the previous page |
+| User Display name | If  the user has no display name, the default display name will be 'anonymous' |
+| Back button | Redirects back to the previous page when tapped |
