@@ -42,6 +42,7 @@ Below is the hierarchy list of our components that you can customize.
 * [Post edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-edit-page)
 * [Post target selection page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-target-selection-page)
 * [Post sharing](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-sharing)
+* [Post rendering](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Post-rendering)
 
 ### Comment
 * [Comment creation](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Comment-creation)
