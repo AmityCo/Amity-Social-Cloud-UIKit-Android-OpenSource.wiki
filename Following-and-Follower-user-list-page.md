@@ -14,6 +14,6 @@ In the **FOLLOWING** page, you will see the list of other users that you're foll
 | Feature | Description |
 | ------------- | ------------- |
 | Current user profile | If current user will access other users' Following and Follower list, he will see his own profile on top of the list |
-| Report/undo report user | User can send report or undo report in this page via the action menu UIKIT included in this page |
-| Remove user from follower list | If current user will access his own follower list , he can remove followers via the three dots button and action menu |
-| Redirect user to user profile page | If user taps on the user item list, he will be redirected to user profile page of that user |
+| Report/undo report user | Report or undo report via the action menu UIKIT included in this page |
+| Remove user from follower list | Remove followers via the three dots button and action menu |
+| Redirect user to user profile page | Tapping on a user in the list will redirect to the profile page of the selected user |
