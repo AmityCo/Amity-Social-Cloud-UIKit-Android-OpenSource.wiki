@@ -11,4 +11,4 @@ This page provides a user picker.
 # Features
 | Feature | Description |
 | ------------- | ------------- |
-| Member Selection | User can select a list of users  |
+| Member Selection | Select a user from the list by tapping the user display name.  |
