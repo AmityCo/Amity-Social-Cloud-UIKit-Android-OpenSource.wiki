@@ -11,5 +11,5 @@ Searching for a community
 
 This page consists of two components represented in tabs.
 
-* Newsfeed
-* Explore
+* [Newsfeed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Newsfeed)
+* [Explore tab](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Explore-tab)
