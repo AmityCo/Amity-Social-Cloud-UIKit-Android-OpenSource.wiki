@@ -8,5 +8,5 @@ News feed tab with My Community component and global feed active
 
 This page consists of the following components:
 
-* Global feed
-* My community preview
+* [Global feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Global-feed)
+* [My community preview](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/My-community-preview)
