@@ -6,5 +6,5 @@ This component shows a list of recommended communities. This is a list of commun
 
 | Feature | Description |
 | ------------- | ------------- |
-| Recommended Community list | User can scroll horizontally to see up to four recommended communities. |
-| Navigation to Community profile | When a user selects a community item, the user is navigated to Community Profile page |
+| Recommended Community list | Scroll horizontally to see up to four recommended communities |
+| Navigation to Community profile | Selecting a community item navigates to Community profile page |
