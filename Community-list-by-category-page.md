@@ -6,5 +6,5 @@ This page shows a list of all communities that belong to a category sorted in al
 
 | Feature | Description |
 | ------------- | ------------- |
-| Community list by category | User can see a list of all communities that belong to a category sorted in alphabetical order. |
-| Navigation to Community Profile page | When a user selects a community item, the user is navigated to Community Profile page |
+| Community list by category | A list of all communities that belong to a category sorted in alphabetical order |
+| Navigation to Community Profile page | Selecting a community in the list navigates to the Community Profile page |
