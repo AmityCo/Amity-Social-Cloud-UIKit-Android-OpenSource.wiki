@@ -1,4 +1,4 @@
-This page shows profile of a community including its own feed.
+This page shows the profile of a community including its own feed.
 
 ### Non-member view
 
@@ -13,13 +13,13 @@ This page shows profile of a community including its own feed.
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MkfqD4lqFN9H2LbZocn%2F-Mkg7cJgEdjC-v0nPoEk%2Fprofile%20-%20creator.png?alt=media&token=1e71a920-4d85-4e56-a9cf-c795741c95fb)
 
 ## Components
-* Community feed
-* Media Gallery
+* [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Community-feed)
+* [Media Gallery](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Media-gallery)
 
 # Features
 
 | Feature | Description |
 | ------------- | ------------- |
-| Becoming a member | User can tap Join button to join a community |
-| Post creation | User can tap the floating action button to open Post creation page |
-| Community profile update | Creator can tap Edit profile button to open Community profile edit page |
+| Becoming a member | Tap **+ Join** to join a community |
+| Post creation | Tap the floating action button to open the Post creation page |
+| Community profile update | Tap the **Edit profile** button to open community profile edit page |
