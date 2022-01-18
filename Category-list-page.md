@@ -6,5 +6,5 @@ This page shows a list of all categories sorted in alphabetical order.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Category list | User can see a list of all categories sorted in alphabetical order. |
-| Navigation to Category detail page | When a user selects a category item, the user is navigated to Category detail page |
+| Category list | A list of all categories sorted in alphabetical order |
+| Navigation to Category detail page | Selecting a category from the list navigates to Category detail page |
