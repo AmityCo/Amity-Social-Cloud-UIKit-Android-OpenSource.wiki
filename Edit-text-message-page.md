@@ -6,6 +6,6 @@ This is the page for editing your message.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Add text | The user can update the text from the original input. |
-| Save  | The user can click save button to save the changes he made. |
-| Discard change  | The user can click 'x' to discard all changes before the user clicks save. |
+| Add text | Add or update the text content in your message |
+| Save  | Tap **Save** to save and confirm the changes |
+| Discard change  | Tap **x** to discard all changes |
