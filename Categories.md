@@ -7,6 +7,6 @@ This component shows a list of up to eight categories in alphabetical order.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Category list | User can see up to eight categories sorted in alphabetical order. |
-| Navigation to Category detail page | When a user clicks on a category item, the user is navigated to Category detail page. |
-| Navigation to Category list | When a user selects the arrow, the user is navigated to Category list page. |
+| Category list | Shows up to eight categories sorted in alphabetical order |
+| Navigation to Category detail page | Selecting a category from the list navigates to the Category detail page |
+| Navigation to Category list | Tapping the arrow navigates back to the Category list page |
