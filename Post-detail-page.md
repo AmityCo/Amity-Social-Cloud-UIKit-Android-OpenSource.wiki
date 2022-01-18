@@ -6,5 +6,5 @@ This page shows content of a post including reactions and comments.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Post content | User can view content of the post including reactions and comments. |
-| Comment creation | User can create a comment by adding text to the compose bar and tapping **Post** |
+| Post content | View content of the post including reactions and comments |
+| Comment creation | Create a comment by adding text to the compose bar and tapping **Post** |
