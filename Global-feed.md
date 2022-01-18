@@ -7,4 +7,4 @@ This component shows the global feed.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Global feed | User can scroll vertically to see a list of posts from the global feed |
+| Global feed | A list of posts from various users and communities. Scroll vertically to see the posts in the global feed. |
