@@ -30,5 +30,5 @@ In the current state, there are two modules that can be used. You can follow the
 
 | Module  | Description |
 | ------------- | ------------- |
-| Social Module | A feature for Social media. User can create community, create post content and view new content generated via Feed. |
-| Chat Module  | A feature that allows user to create chat groups, sending a variety of message type such as text, image, etc. |
+| [Social Module](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-the-social-feature) | A feature for Social media. User can create community, create post content and view new content generated via Feed. |
+| [Chat Module](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Using-the-chat-features)  | A feature that allows user to create chat groups, sending a variety of message type such as text, image, etc. |
