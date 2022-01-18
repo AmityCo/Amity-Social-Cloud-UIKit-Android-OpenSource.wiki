@@ -6,5 +6,5 @@ This is where you can see the message conversation.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Show list of message | The latest message bubble will be on the bottom of the screen, and the user can scroll up to see all messages. |
-| Date label | Grouping messages by the sent date. |
+| Show list of message | The latest message bubble will be on the bottom of the screen. Scroll up to see all messages. |
+| Date label | Grouping messages by the sent date |
