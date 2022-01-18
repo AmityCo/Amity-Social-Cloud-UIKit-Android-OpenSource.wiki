@@ -8,7 +8,7 @@ This page allows user to interact with the user profile.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Edit profile | Will redirect to User profile edit page when clicked |
+| Edit profile | Will redirect to [User profile edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-profile-edit-page) when tapped |
 
 ## Other User's profile setting page
 
@@ -32,5 +32,5 @@ If user is not connected with the user, only report/unreport button will be show
 
 | Feature | Description |
 | ------------- | ------------- |
-| Report/unreport | User can report or unreport user in this user setting page |
-| Unfollow | User can unfollow other user  |
+| Report/unreport | Report or unreport user in this user setting page |
+| Unfollow | Unfollow other users  |
