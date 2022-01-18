@@ -6,8 +6,8 @@ An audio message bubble is a message bubble with an audio content. It appears wh
 
 | Feature | Description |
 | ------------- | ------------- |
-| Click to play | If the user clicks on the voice message , the system will play the audio |
-| Click to stop | If the user clicks on the playing voice message or play another voice message, the system will stop playing the playing audio. |
+| Tap to play | Tapping on the voice message will play the audio |
+| Tap to stop | When the audio message is playing, taping it will stop the audio |
 
 # Audio message recorder
 
@@ -16,5 +16,5 @@ An audio message bubble is a message bubble with an audio content. It appears wh
 
 | Feature | Description |
 | ------------- | ------------- |
-| Hold to record | The user can hold to record an audio message for up to 60 seconds. Once the user releases the finger, the system will send the audio message. |
-| Discard the record | The user can drag the finger to the bin button to discard the current recording session. |
+| Hold to record | Hold to record an audio message for up to 60 seconds. The audio message will be sent automatically once you release. |
+| Discard the record | Drag the audio to the bin button to discard the current recording |
