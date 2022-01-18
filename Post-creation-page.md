@@ -75,5 +75,5 @@ You can mention users in a livestream post.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Post creation | User can create post by adding content such as text, images, videos and files. |
+| Post creation | Create post by adding content such as text, images, videos and files. |
 | Mention in post | Mention users in post by typing @ to activate mention suggestion and selecting their names in the suggestion list. Up to 30 users can be mentioned per post. <br> An alert will be shown if character count is greater than 50000 or mentions count is greater than 30. |
