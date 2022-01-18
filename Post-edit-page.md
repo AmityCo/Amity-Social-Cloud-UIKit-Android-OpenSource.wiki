@@ -13,6 +13,6 @@ Edit mentioned users in a post
 
 | Feature | Description |
 | ------------- | ------------- |
-| Text editing | User can edit text content |
-| Image removal | User can remove images |
-| File removal | User can remove files |
+| Text editing | Edit text content of the post |
+| Image removal | Remove images from the post |
+| File removal | Remove files from the post |
