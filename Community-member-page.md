@@ -1,4 +1,4 @@
-This page displays the list of members for a given community.
+This page displays the list of members for a given community. It has separate tabs for members and community moderators.
 
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX7-pE_fJK2AqfmRFHD%2F-MX70DY2zcLfFN4qFBuW%2Fimage%20(21)%20(1).png?alt=media&token=397126b0-e25d-46b5-853d-08ef16e9e82d)
 
@@ -6,5 +6,5 @@ This page displays the list of members for a given community.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Navigation to user profile page | Navigation to user profile page |
+| Navigation to user profile page | Selecting a member from the list navigates to the user's profile page |
 | Report user | User can report members present in community |
