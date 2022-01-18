@@ -57,7 +57,7 @@ Cancel request is shown if user has pending request and waiting for the request 
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyGv-g4WgnkxqSPeDO%2F-McyJpG0dIXX0w9mHcxK%2Fimage.png?alt=media&token=595c18b9-d44a-4104-9b10-fbd594689265)
 
 ## Components
-* User feed 
+* [User feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/User-feed) 
 
 # Features
 
