@@ -7,4 +7,4 @@ Users can be mentioned in comments
 
 | Feature | Description |
 | ------------- | ------------- |
-| Comment creation | Add comments to post |
+| Comment creation | Add comments to posts |
