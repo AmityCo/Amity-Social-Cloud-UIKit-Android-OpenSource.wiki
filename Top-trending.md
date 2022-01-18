@@ -6,5 +6,5 @@ This component shows up to five top trending communities. This is a list of comm
 
 | Feature | Description |
 | ------------- | ------------- |
-| Top trending Community list | User can see up to five top trending communities. |
-| Navigation to Community profile | When a user selects a community item , the user is navigated to Community Profile page |
+| Top trending Community list | Shows up to five top trending communities |
+| Navigation to Community profile | Selecting a community from the list navigates to the community's profile page |
