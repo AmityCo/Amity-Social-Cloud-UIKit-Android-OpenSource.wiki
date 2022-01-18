@@ -10,5 +10,5 @@ This page shows a list of the most recent chats.
 
 | Feature | Description |
 | ------------- | ------------- |
-| Recent chat list  | A list of the most recent chats |
+| Recent chat list  | List of the most recent chats |
 | Navigation to Message list | Selecting a specific chat by tapping on it opens a chatroom page |
