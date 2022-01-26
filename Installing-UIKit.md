@@ -42,47 +42,10 @@ android {
     
 }
     
-dependency {
-implementation 'com.github.AmityCo.Amity-Social-Cloud-UIKit-Android:amity-uikit:x.y.z'
-}
-```
-
 | :memo:        | AmityUIKit already includes our SDK. Don’t install AmitySDK separately if you have already installed the UIKit.       |
 |---------------|:------------------------|
 
 
-# Android API level below 24
-
-If your minSDKVersion is below 24, ie., 23 or 21, there are additional configurations required.
-
-In your project `build.gradle`,
-```kotlin
-buildscript {
-    repositories {
-        google()
-        gradlePluginPortal()
-        ...
-    }
-    dependencies {
-        ...
-        classpath 'gradle.plugin.com.github.sgtsilvio.gradle:android-retrofix:0.4.1'
-    }
-}
-```
-In your app module's `build.gradle` ,
-```kotlin
-apply plugin: 'com.android.application'
-apply plugin: 'com.github.sgtsilvio.gradle.android-retrofix'
-
-...
-
-dependencies {
-    ...
-    implementation 'net.sourceforge.streamsupport:android-retrostreams:1.7.4'
-    implementation 'net.sourceforge.streamsupport:android-retrofuture:1.7.4'
-    ...
-}
-```
 
 # Managing conflicting file generation
 
