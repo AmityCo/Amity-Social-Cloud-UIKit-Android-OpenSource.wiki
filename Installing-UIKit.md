@@ -41,6 +41,8 @@ android {
     }
     
 }
+```
+
     
 | :memo:        | AmityUIKit already includes our SDK. Don’t install AmitySDK separately if you have already installed the UIKit.       |
 |---------------|:------------------------|
