@@ -2,7 +2,7 @@ Our Chat and Social UIKit for Amity Social Cloud is a development kit with a use
 
 We open-sourced our project so you will have complete control of the visual style with endless customizations. Just fork the source code separately and apply the customizations in the forked source code.
 
-Here are the steps:
+**Here are the steps:**
 
 1. Download the AmityUIKit source code [here](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource). ( git clone https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource.git )
 1. Once you’ve forked the project, you can go ahead and make any customizations you like.
