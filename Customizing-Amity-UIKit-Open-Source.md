@@ -10,5 +10,5 @@ Here are the steps:
 
 **Other related pages:**
 
-* Contributing to Amity UIKit Open Source
+* [Contributing to Amity UIKit Open Source](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Contributing-to-Amity-UIKit-Open-Source)
 * [Submitting fixes and feature requests](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-Android-OpenSource/wiki/Submitting-fixes-and-feature-requests)
