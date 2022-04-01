@@ -5,7 +5,7 @@ Our community group functionality within the UIKit will allow you to explore soc
 # Whole feature using default settings
 You can use the whole social feature with the default settings. This is the quickest way to start using the Community feature. All the default logic and navigation has already been defined.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6vEFkXRSxAovwKlSz%2F-MX6vWSMjljMkmFebuLk%2FScreen%20Shot%202563-10-26%20at%2014.46.25%20(3).png?alt=media&token=fff7614c-4049-4b0e-8f07-c9310d58e36e)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6vEFkXRSxAovwKlSz%2F-MX6vWSMjljMkmFebuLk%2FScreen%20Shot%202563-10-26%20at%2014.46.25%20(3).png?alt=media&token=fff7614c-4049-4b0e-8f07-c9310d58e36e)
 
 # Component customization
 There are many components that you can use and integrate into your existing application. Amity UIKit provides already built UI elements on a single page. You can change the appearance, such as color and typography, in the global settings. However, the UIKit does not allow you to replace these small components with other views. In addition, you cannot modify the view hierarchy inside the page.
