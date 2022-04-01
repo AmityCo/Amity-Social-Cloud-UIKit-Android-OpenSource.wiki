@@ -1,6 +1,6 @@
 This page provides a list of feed that user can create a post on.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71317k59mpvNjFbld%2F-MX71guW7IZdJ2zXK6sB%2Fimage%20(29)%20(1).png?alt=media&token=211028da-ca27-4c5c-8b1e-13c1ce8bcebc)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71317k59mpvNjFbld%2F-MX71guW7IZdJ2zXK6sB%2Fimage%20(29)%20(1).png?alt=media&token=211028da-ca27-4c5c-8b1e-13c1ce8bcebc)
 
 # Features
 
