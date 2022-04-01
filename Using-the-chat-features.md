@@ -1,6 +1,6 @@
 Our chat functionality within the UIKit will allow you to explore how to best integrate and design messaging features and visually see how they will look in your app.
 
-![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FvizBTVCX57rwxma3MEXV%2FandroidAddMessageButton.png?alt=media&token=9d045c1d-d74f-4946-8db4-62c53e71ac94)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX60ogKlcKvZFR15-4g%2F-MX61l0fK7q_VPd-Z5tJ%2Fimage%20(17).png?alt=media&token=bbad9406-1109-42c2-a26b-585fd6b28f58)
 
 # Whole feature using default settings
 
