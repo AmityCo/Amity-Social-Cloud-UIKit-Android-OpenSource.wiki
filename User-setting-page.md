@@ -2,7 +2,7 @@ This page allows user to interact with the user profile.
 
 ## User's own profile setting page
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyN4WODqemH6hzR7zo%2F-McyNV7Km8qaP3z9gkVF%2Fimage.png?alt=media&token=35e29ff5-a0e5-41f3-b4c2-9f98d8407ef7)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyN4WODqemH6hzR7zo%2F-McyNV7Km8qaP3z9gkVF%2Fimage.png?alt=media&token=35e29ff5-a0e5-41f3-b4c2-9f98d8407ef7)
 
 ## Features
 
