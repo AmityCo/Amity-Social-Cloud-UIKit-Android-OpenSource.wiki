@@ -11,7 +11,7 @@ An audio message bubble is a message bubble with an audio content. It appears wh
 
 # Audio message recorder
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75OtjGacPH7iMoykV%2Fimage%20(44)%20(1).png?alt=media&token=f97ed6b9-2e52-4870-964d-330ec610a60e)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75OtjGacPH7iMoykV%2Fimage%20(44)%20(1).png?alt=media&token=f97ed6b9-2e52-4870-964d-330ec610a60e)
 
 
 | Feature | Description |
