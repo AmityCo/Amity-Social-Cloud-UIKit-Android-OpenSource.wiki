@@ -18,7 +18,7 @@ There are 2 main state based on the user connection:
 
 If user is connected with the target user , unfollow and report/unreport button will show.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyK5Ku3heOaUJLSWLB%2F-McyLQ6Zh8gTU_1F_C3z%2Fimage.png?alt=media&token=e5f865c7-ebb3-4364-9439-389ff6a2b8a4)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyK5Ku3heOaUJLSWLB%2F-McyLQ6Zh8gTU_1F_C3z%2Fimage.png?alt=media&token=e5f865c7-ebb3-4364-9439-389ff6a2b8a4)
 
 | :memo:        | In version 2.2, we do not have the User notification setting in the menu.  |
 |---------------|:------------------------|
@@ -28,7 +28,7 @@ If user is connected with the target user , unfollow and report/unreport button 
 
 If user is not connected with the user, only report/unreport button will be show.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyK5Ku3heOaUJLSWLB%2F-McyLX2OgF35tiL0fFq9%2Fimage.png?alt=media&token=fc4aa450-1922-4d64-b187-254602b20dc2)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-McyK5Ku3heOaUJLSWLB%2F-McyLX2OgF35tiL0fFq9%2Fimage.png?alt=media&token=fc4aa450-1922-4d64-b187-254602b20dc2)
 
 | Feature | Description |
 | ------------- | ------------- |
