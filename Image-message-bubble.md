@@ -11,7 +11,7 @@ An image message bubble is a message bubble with an image content. It appears wh
 
 # Image preview page
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75Ff3g6gLlye7CIqQ%2Fimage%20(42)%20(1).png?alt=media&token=76c215be-af64-48b8-ae05-9676d1e745ad)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75Ff3g6gLlye7CIqQ%2Fimage%20(42)%20(1).png?alt=media&token=76c215be-af64-48b8-ae05-9676d1e745ad)
 
 # Features
 
