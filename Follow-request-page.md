@@ -2,12 +2,12 @@ In this page, user can see all the follow request he has received. He can either
 
 If user can accept or decline successfully, system shows popup and removes the request.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md0ToKUAXzNe9XbkVL2%2F-Md0VcIamr8KhhUHwS2Z%2Fimage.png?alt=media&token=b2d55f44-2323-4cee-aace-9c226b66919b)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md0ToKUAXzNe9XbkVL2%2F-Md0VcIamr8KhhUHwS2Z%2Fimage.png?alt=media&token=b2d55f44-2323-4cee-aace-9c226b66919b)
 
 If the request is not available or has server connection issues, a system error will show.
 
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md0ToKUAXzNe9XbkVL2%2F-Md0W2OXnxDCE22rtkbv%2Fimage.png?alt=media&token=05ead1e8-a958-4aea-a62a-e18394eb5648)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md0ToKUAXzNe9XbkVL2%2F-Md0W2OXnxDCE22rtkbv%2Fimage.png?alt=media&token=05ead1e8-a958-4aea-a62a-e18394eb5648)
 
 
 
