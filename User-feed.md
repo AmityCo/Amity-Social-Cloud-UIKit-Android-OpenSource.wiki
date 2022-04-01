@@ -1,4 +1,4 @@
-This component shows a user feed of a specific user.
+This component shows a feed of a specific user.
 
 ### Default user feed  
 
