@@ -1,6 +1,6 @@
 An audio message bubble is a message bubble with an audio content. It appears when you send or receive an audio message.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75K3YygBWSPV8DqF1%2Fimage%20(43)%20(1).png?alt=media&token=800a7ef2-1603-4005-89a9-b7a3ac8c6c72)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX75K3YygBWSPV8DqF1%2Fimage%20(43)%20(1).png?alt=media&token=800a7ef2-1603-4005-89a9-b7a3ac8c6c72)
 
 # Features
 
