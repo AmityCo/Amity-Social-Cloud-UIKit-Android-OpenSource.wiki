@@ -1,6 +1,6 @@
 This page shows all the messages in a direct chat.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX74sEjM-aBTiAt32OH%2Fimage%20(37)%20(1).png?alt=media&token=6b1d3a57-4e5a-4614-970b-27fa38a666a0)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX71pAG9T-gEF3fYgW3%2F-MX74sEjM-aBTiAt32OH%2Fimage%20(37)%20(1).png?alt=media&token=6b1d3a57-4e5a-4614-970b-27fa38a666a0)
 
 It has the following components:
 
