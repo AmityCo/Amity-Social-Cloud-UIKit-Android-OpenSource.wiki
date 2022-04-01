@@ -1,11 +1,20 @@
 This component shows a user feed of a specific user.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX70GkWhOjWAOGQ_3ax%2F-MX70nj2Lmm4whN7wlVQ%2Fimage%20(24)%20(1).png?alt=media&token=60768f84-cb07-424f-810b-8a200ae46279)
+### Default user feed  
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX70GkWhOjWAOGQ_3ax%2F-MX70rE2Z_QfSlHaSAfo%2Fimage%20(25)%20(1).png?alt=media&token=70275095-8215-49d1-9e3a-39dae70c70de)
+This view allows user to view and interact with the feed content normally. This also applies when the Privacy setting is Public.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Mcwk64hWfrmL3VQa9VC%2F-McyFr_PH9_1Ev81aRjF%2Fviewer.jpg?alt=media&token=0164bf8e-5803-42d9-9c37-2688442c5397)
+
+### Private user feed  
+
+This view block any user to see the target user feed content. This view only exist if the Private setting is Private.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Mcwk64hWfrmL3VQa9VC%2F-McyFIkDCXF8Ayny1-0g%2FPrivateAccount.jpg?alt=media&token=ad919e53-5656-448d-9ed8-10db97da8f5c)
 
 # Features
 
 | Feature | Description |
 | ------------- | ------------- |
 | User feed | User can scroll vertically to see a list of posts from a user feed |
+| Private feed | User can not see the feed content if user is not connected and the Privacy setting is Private |
