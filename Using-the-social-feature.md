@@ -1,6 +1,6 @@
 Our community group functionality within the UIKit will allow you to explore social features and how they will look in your app. <br>
 
-![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6vEFkXRSxAovwKlSz%2F-MX6vWSMjljMkmFebuLk%2FScreen%20Shot%202563-10-26%20at%2014.46.25%20(3).png?alt=media&token=fff7614c-4049-4b0e-8f07-c9310d58e36e)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXBN0wcZZoi0encfjO1%2F-MXBNE1Xpt1jHd9ef6uf%2Fimage%20(56).png?alt=media&token=9be117de-7dd3-44dd-9b54-b22715317022)
 
 # Whole feature using default settings
 You can use the whole social feature with the default settings. This is the quickest way to start using the Community feature. All the default logic and navigation has already been defined.
